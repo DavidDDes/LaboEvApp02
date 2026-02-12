@@ -1,0 +1,14 @@
+{
+  "name": "lab02",
+  "version": "1.0.0",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "electron": "^40.4.0",
+    "typescript": "^5.9.3",
+    "@types/node": "^25.2.3"
+  }
+}
